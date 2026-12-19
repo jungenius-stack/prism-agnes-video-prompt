@@ -1,0 +1,36 @@
+{
+  "name": "prism-agnes-video-prompt",
+  "version": "1.0.0",
+  "description": "Agnes Video 2.5 / 2.5 Flash 的「棱镜版」提示词技能：三段壳 × 六维覆盖，API 就绪，自带 56 条机检规则与 55 个测试夹具",
+  "keywords": [
+    "agnes",
+    "agnes-video",
+    "video-prompt",
+    "prompt-engineering",
+    "ai-video",
+    "agent-skill",
+    "claude-skill",
+    "workbuddy",
+    "linter",
+    "prism"
+  ],
+  "license": "MIT",
+  "author": "AgnesStudio",
+  "homepage": "https://github.com/jungenius-stack/prism-agnes-video-prompt#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jungenius-stack/prism-agnes-video-prompt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jungenius-stack/prism-agnes-video-prompt/issues"
+  },
+  "files": [
+    "SKILL.md",
+    "manifest.json",
+    "CHANGELOG.md",
+    "references",
+    "assets",
+    "scripts",
+    "evals"
+  ]
+}
