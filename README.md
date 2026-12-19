@@ -4,6 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
+[![npm](https://img.shields.io/npm/v/prism-agnes-video-prompt.svg)](https://www.npmjs.com/package/prism-agnes-video-prompt)
 [![Python](https://img.shields.io/badge/python-3.x-blue.svg)](scripts/)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-blue.svg)](https://agentskills.io)
 
@@ -149,6 +150,14 @@ git clone https://github.com/jungenius-stack/prism-agnes-video-prompt ~/.claude/
 ### 方式四：作为参考资料使用
 
 即使 runtime 不支持 Agent Skills 自动加载，也可以把 `SKILL.md` 的内容直接粘进对话——它本质就是一份 markdown + YAML frontmatter。
+
+### 方式五：npm
+
+```bash
+npm install prism-agnes-video-prompt
+```
+
+装完把 `node_modules/prism-agnes-video-prompt/` 整个目录复制到你的 skills 目录即可（包内就是这套 skill 文件：`SKILL.md`、`references/`、`assets/`、`scripts/`、`evals/`）。
 
 ---
 
