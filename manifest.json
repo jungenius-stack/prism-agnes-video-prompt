@@ -1,0 +1,22 @@
+{
+  "id": "prism-agnes-video-prompt",
+  "name": "Agnes Video 提示词（棱镜版 Prism）",
+  "version": "1.0.0",
+  "description": "agnes-video-prompt 的棱镜版（Prism）技能：官方三段壳＋六段式静态/动态分层——静态三维（主体与场景/视觉风格/一致性要求）进【全局设定】写一次，动态三维（动作与变化/镜头语言/声音与节奏）进时间轴每段正向；保留指南全部约束。语言跟随题材（中文题材全中文、英文题材全英文、不混排）；API 交付必须用 <Picture N>，网页端 @图片N 判硬失败（R055）。用户明确要棱镜版（Prism）时用本技能，官方三段式用 agnes-video-prompt。默认交付 API 就绪提示词＋请求体。",
+  "author": "AgnesStudio",
+  "type": "skill",
+  "triggers": [
+    "Agnes棱镜版",
+    "棱镜版提示词",
+    "prism提示词",
+    "prism-agnes-video-prompt"
+  ],
+  "tags": [
+    "Agnes",
+    "视频提示词",
+    "棱镜版",
+    "Prism",
+    "漫剧"
+  ],
+  "license": "MIT"
+}
